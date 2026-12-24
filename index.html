@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yishu Lei (雷逸舒) - Homepage</title>
+  <meta name="description" content="Yishu Lei (雷逸舒) is a Researcher at Baidu's ERNIE Foundation Model Team, working on Visual Coding and multimodal foundation models.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="page">
+  <aside class="sidebar">
+    <img class="avatar" src="images/avatar-placeholder.svg" alt="Yishu Lei (placeholder avatar)">
+    <h1 class="name">Yishu Lei <span class="cn">(雷逸舒)</span></h1>
+    <div class="affil">Researcher, ERNIE Foundation Model Team<br>Baidu</div>
+    <div class="location">Shenzhen, China</div>
+
+    <nav class="side-nav" aria-label="Sections">
+      <a href="#about-me">About Me</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+    </nav>
+
+    <div class="side-links">
+      <a href="mailto:cslys1999@163.com"><span class="ico">E</span>Email</a>
+      <a href="https://scholar.google.com/citations?user=NgypVvoAAAAJ" target="_blank" rel="noopener"><span class="ico">S</span>Google Scholar</a>
+      <a href="https://github.com/Alittleegg" target="_blank" rel="noopener"><span class="ico">G</span>GitHub</a>
+      <a href="https://huggingface.co/cslys1999" target="_blank" rel="noopener"><span class="ico">H</span>Hugging Face</a>
+    </div>
+
+    <div class="side-tags">
+      <span>Visual Coding</span>
+      <span>Multimodal Foundation Model</span>
+      <span>Audio-Language Model</span>
+      <span>Video Understanding</span>
+      <span>Pre-training Architecture</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <span class="anchor" id="about-me"></span>
+    <section class="about">
+      <p>I am currently a Researcher at Baidu's <strong>ERNIE Foundation Model Team</strong>, working on the Agent foundation's <strong>Visual Coding</strong> — using code to generate web pages, games, 3D, PPT, and video. My work spans Visual Coding data and evaluation, audio-visual multimodal foundation models, and pre-training architecture. I am a core contributor to <strong>ERNIE 5.0</strong> and one of the lead authors of the open-source compact audio language model <strong>Eureka-Audio</strong>.</p>
+
+      <p>I received my master's degree in Computer Technology from <a href="https://www.scut.edu.cn/" target="_blank" rel="noopener">South China University of Technology (华南理工大学)</a> in 2025. My work has been published at <strong>ACL</strong>, <strong>EMNLP</strong>, and <strong>ICLR</strong>, with a focus on multimodal foundation models and data-centric evaluation.</p>
+
+      <p>I am always open to research collaborations, technical exchanges, and interesting problems — feel free to reach out at <strong>cslys1999@163.com</strong>.</p>
+
+      <div class="tags">
+        <span>Visual Coding</span>
+        <span>Multimodal Foundation Model</span>
+        <span>Audio-Language Model</span>
+        <span>Video Understanding</span>
+        <span>Pre-training Architecture</span>
+      </div>
+    </section>
+
+    <span class="anchor" id="news"></span>
+    <section>
+      <h2>🔥 News</h2>
+      <div class="news-box">
+        <ul>
+          <li><em>2026.12</em> 🎉 Personal homepage is online.</li>
+          <li><em>2026.04</em> 🎉 Two papers (<strong>MoE Adapter</strong> and <strong>CORD</strong>) were accepted by <strong>Findings of ACL 2026</strong>.</li>
+          <li><em>2026.02</em> 🚀 Open-sourced <strong>Eureka-Audio</strong>, a 1.7B compact audio understanding model with competitive performance and 3.7× faster decoding.</li>
+          <li><em>2026.01</em> ⭐ Participated in the core development of Baidu's <strong>ERNIE 5.0 (文心一言)</strong> and was listed as a contributor in the technical report.</li>
+          <li><em>2026</em> 🎉 <strong>oHC</strong> was accepted by <strong>ICLR 2026</strong>; <strong>MotionScript</strong> was accepted by <strong>Findings of EMNLP 2026</strong>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <span class="anchor" id="publications"></span>
+    <section>
+      <h2>📝 Publications</h2>
+
+      <div class="filter-wrap">
+        <input id="pub-search" type="search" placeholder="Filter by title, venue, or author..." aria-label="Filter publications">
+        <span id="pub-count" class="filter-count"></span>
+      </div>
+
+      <h3>Representative Work</h3>
+
+      <article class="pub-card">
+        <div class="pub-thumb"><img src="images/eureka-audio.png" alt="Eureka-Audio"></div>
+        <div class="pub-body">
+          <div class="venue">Technical Report · 2026</div>
+          <h4><a href="https://arxiv.org/abs/2602.13954" target="_blank" rel="noopener">Eureka-Audio: Triggering Audio Intelligence in Compact Language Models</a></h4>
+          <p class="authors">Dan Zhang*, <strong>Yishu Lei*</strong>, Jing Hu*, Shuwei He*, Songhe Deng, Xianlong Luo, Danxiang Zhu, Shikun Feng, Rui Liu, Jingzhou He, Yu Sun, Hua Wu, Haifeng Wang</p>
+          <p class="desc">A compact 1.7B audio-language model built on a sparse Mixture-of-Experts adapter and the <strong>DataFlux</strong> data synthesis pipeline. It matches 30B-class audio understanding (MMAU 74.67 vs. 74.57) with 1/17 parameters and 3.7× faster decoding.</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2602.13954" target="_blank" rel="noopener">Paper</a>
+            <a href="https://github.com/Alittleegg/Eureka-Audio" target="_blank" rel="noopener">Code</a>
+            <a href="https://huggingface.co/cslys1999/Eureka-Audio-Instruct" target="_blank" rel="noopener">Model</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub-card">
+        <div class="pub-thumb"><img src="images/moe-adapter.png" alt="MoE Adapter"></div>
+        <div class="pub-body">
+          <div class="venue">Findings of ACL 2026</div>
+          <h4><a href="https://arxiv.org/abs/2601.02967" target="_blank" rel="noopener">MoE Adapter for Large Audio Language Models: Sparsity, Disentanglement, and Gradient-Conflict-Free</a></h4>
+          <p class="authors"><strong>Yishu Lei*</strong>, Shuwei He*, Jing Hu, Dan Zhang, Xianlong Luo, Danxiang Zhu, Shikun Feng, Rui Liu, Jingzhou He, Yu Sun, Hua Wu, Haifeng Wang</p>
+          <p class="desc">A sparse Mixture-of-Experts adapter that routes heterogeneous acoustic inputs to specialized experts and mitigates gradient conflict. Same-parameter control: +2.87pp average on audio understanding; gradient cosine flips from −0.020 to +0.029.</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2601.02967" target="_blank" rel="noopener">Paper</a>
+            <a href="https://github.com/Alittleegg/Eureka-Audio" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub-card">
+        <div class="pub-thumb"><img src="images/motion.png" alt="MotionScript"></div>
+        <div class="pub-body">
+          <div class="venue">Findings of EMNLP 2026</div>
+          <h4><a href="https://aclanthology.org/2026.findings-emnlp.1176.pdf" target="_blank" rel="noopener">Diagnosing and Selecting Synthetic Motion Tasks for Video RLVR</a></h4>
+          <p class="authors"><strong>Yishu Lei</strong> et al.</p>
+          <p class="desc">Code-synthesized, verifiable motion tasks for video RLVR. A diagnostic interference matrix and a transferability index (SI) select task combinations: +7pp on TOMATO motion tasks and +4.25pp online versus the hot-start model.</p>
+          <div class="pub-links">
+            <a href="https://aclanthology.org/2026.findings-emnlp.1176.pdf" target="_blank" rel="noopener">Paper</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub-card">
+        <div class="pub-thumb"><img src="images/ohc.png" alt="oHC"></div>
+        <div class="pub-body">
+          <div class="venue">ICLR 2026</div>
+          <h4><a href="https://arxiv.org/abs/2609.02672" target="_blank" rel="noopener">oHC: Orthogonal Hyper-Connections on SO(4) via Quaternions</a></h4>
+          <p class="authors"><strong>Yishu Lei</strong> et al.</p>
+          <p class="desc">Orthogonal hyper-connections (oHC) constrain the residual mixing matrix to SO(n), preserving signal norm while retaining cross-stream mixing. A pair of unit quaternions parameterizes SO(4) in closed form, with no SVD/Sinkhorn projection; better BPB and stable multi-stream pre-training.</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2609.02672" target="_blank" rel="noopener">Paper</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub-card">
+        <div class="pub-thumb"><img src="images/cord.png" alt="CORD"></div>
+        <div class="pub-body">
+          <div class="venue">Findings of ACL 2026</div>
+          <h4><a href="https://arxiv.org/abs/2601.16547" target="_blank" rel="noopener">CORD: Bridging the Audio-Text Reasoning Gap via Weighted On-policy Cross-modal Distillation</a></h4>
+          <p class="authors">Jing Hu, Danxiang Zhu, Xianlong Luo, Dan Zhang, Shuwei He, <strong>Yishu Lei</strong>, Haitao Zheng, Shikun Feng, Jingzhou He, Yu Sun, Hua Wu, Haifeng Wang</p>
+          <p class="desc">Cross-modal on-policy distillation for audio LLMs: text-conditioned OPD at the token level plus GRPO with answer-outcome rewards. It closes 41.6% / 44.8% of the audio-text reasoning gap on two main benchmarks.</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2601.16547" target="_blank" rel="noopener">Paper</a>
+          </div>
+        </div>
+      </article>
+
+      <h3>More Publications</h3>
+      <ul class="more-pubs">
+        <li><span class="m-venue">arXiv 2026</span> <a href="https://arxiv.org/abs/2605.26967" target="_blank" rel="noopener">CodecCap: High-Fidelity Codec-Inspired Residual Modeling for Dense Video Captioning</a>, Zihan Lin*, Songhe Deng*, Shuwei He*, Danxiang Zhu, Dan Zhang, <strong>Yishu Lei</strong>, Xianlong Luo, Shikun Feng, Rui Liu.</li>
+        <li><span class="m-venue">Technical Report 2026</span> <a href="https://arxiv.org/abs/2602.04705" target="_blank" rel="noopener">ERNIE 5.0 Technical Report</a>, ERNIE Team, Baidu (<strong>Yishu Lei</strong>, Core Contributor).</li>
+        <li><span class="m-venue">Under Review</span> <a href="https://arxiv.org/abs/2510.10293" target="_blank" rel="noopener">MatryoshkaThinking: Recursive Test-Time Scaling Enables Efficient Reasoning</a>, <strong>Yishu Lei</strong> et al.</li>
+        <li><span class="m-venue">Technical Report 2025</span> <a href="https://ernie.baidu.com/blog/publication/ERNIE_Technical_Report.pdf" target="_blank" rel="noopener">ERNIE 4.5 Technical Report</a>, ERNIE Team, Baidu (<strong>Yishu Lei</strong>, Participant).</li>
+      </ul>
+    </section>
+
+    <span class="anchor" id="education"></span>
+    <section>
+      <h2>🎓 Education</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="time">2022.09 – 2025.06</div>
+          <div class="what">
+            <strong>M.S. in Computer Technology</strong><br>
+            South China University of Technology (华南理工大学), Guangzhou, China
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <span class="anchor" id="experience"></span>
+    <section>
+      <h2>💻 Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="time">2025.07 – Present</div>
+          <div class="what">
+            <strong>Researcher, ERNIE Foundation Model Team</strong>, Baidu, Shenzhen, China<br>
+            Working on Visual Coding for the Agent foundation: data synthesis, evaluation, and Skill internalization; core contributor to ERNIE 5.0.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Yishu Lei (雷逸舒). Built with a simple static site.
+    </footer>
+  </main>
+</div>
+
+<script>
+(function () {
+  var input = document.getElementById('pub-search');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.pub-card, .more-pubs li'));
+  var count = document.getElementById('pub-count');
+  function apply() {
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function (el) {
+      var match = !q || el.textContent.toLowerCase().indexOf(q) !== -1;
+      el.style.display = match ? '' : 'none';
+      if (match) shown++;
+    });
+    count.textContent = q ? shown + ' match' + (shown === 1 ? '' : 'es') : '';
+  }
+  if (input) { input.addEventListener('input', apply); }
+})();
+</script>
+</body>
+</html>
