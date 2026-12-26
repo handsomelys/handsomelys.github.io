@@ -93,8 +93,12 @@ a:hover { text-decoration: underline; }
   text-align: left;
   font-size: 13px;
 }
-.side-links a { color: var(--text); display: flex; align-items: center; gap: .55rem; padding: .28rem .45rem; border-radius: 6px; }
-.side-links a:hover { background: var(--soft); text-decoration: none; color: var(--accent); }
+.side-links a { color: var(--text); display: flex; align-items: flex-start; gap: .55rem; padding: .32rem .45rem; border-radius: 6px; }
+.side-links a:hover { background: var(--soft); text-decoration: none; }
+.side-links a:hover .link-label { color: var(--accent); }
+.link-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.32; }
+.link-label { font-size: 13px; color: var(--text); }
+.link-url { font-size: 9.5px; color: var(--muted); word-break: break-all; margin-top: 1px; }
 .ico {
   display: inline-flex;
   width: 22px; height: 22px;
